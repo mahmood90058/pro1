@@ -1,0 +1,138 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+
+body{
+    background-color: black;
+    color: white;
+    
+
+}
+
+.container{
+    max-width: 1200px;
+    margin:0 auto;
+    /* background-color: white; */
+    margin-top: 50px;
+    
+}
+
+h1{
+    text-align: center;
+    font-size: 50px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+
+    
+
+}
+.search-bar{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.input-search{
+    width: 330px;
+    padding: 20px;
+    border-radius: 20px;
+    font-size: 20px;
+    font-weight: 300;
+    border: none;
+    outline: none;
+    
+
+}
+
+.btn-search{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: none;
+    outline: none;
+    font-size: 20px;
+    font-weight: 400;
+    cursor: pointer;
+    background-color: green;
+    color: white;
+}
+
+.filters{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 40px;
+}
+
+#sort-by{
+    border-radius: 20px;
+    font-size: 15px;
+    padding: 5px 5px;
+
+}
+#genre{
+    border-radius: 20px;
+    font-size: 15px;
+    padding: 5px 5px;
+
+}
+
+.movie-list{
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    gap: 20px;
+    padding: 50px 50px;
+}
+
+.movie-card{
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    height: max-content;
+    color: black;
+    gap: 5px;
+    display: flex;
+    flex-direction: column;
+}
+
+.pagination{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    
+}
+.previous{
+    padding: 10px 20px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 300;
+    cursor: pointer;
+    background-color: red;
+    color: white;
+    outline: none;
+    border: none;
+
+}
+.next{
+    padding: 10px 20px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 300;
+    cursor: pointer;
+    background-color: green;
+    color: white;
+    outline: none;
+    border: none;
+
+}
+
+
